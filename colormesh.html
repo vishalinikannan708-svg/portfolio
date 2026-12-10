@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ColorMesh | Project Showcase</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../css/project-details.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="project-detail-page">
+
+    <!-- BACKGROUND -->
+    <div class="project-bg"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="project-navbar">
+        <a href="../index.html" class="project-logo">
+            VISHALINI<span>.</span>
+        </a>
+
+        <a href="../index.html#projects" class="back-link">
+            ← Back to Portfolio
+        </a>
+    </nav>
+
+    <!-- HERO -->
+    <header class="project-hero">
+
+        <div class="project-hero-content">
+
+            <span class="project-label">
+                FEATURED PROJECT / 01
+            </span>
+
+            <h1>
+                Color<span>Mesh</span>
+            </h1>
+
+            <h2>
+                A Graph Coloring Approach to Conflict-Free
+                Network Key and Resource Allocation
+            </h2>
+
+            <p>
+                Exploring graph coloring as a way to organize
+                network resources, avoid allocation conflicts
+                and support improved security.
+            </p>
+
+            <div class="project-tech">
+                <span>Python</span>
+                <span>Graph Theory</span>
+                <span>Cybersecurity</span>
+                <span>Network Concepts</span>
+            </div>
+
+        </div>
+
+        <div class="project-hero-image">
+            <img
+                src="../images/projects/colormesh.png"
+                alt="ColorMesh graph coloring network visualization"
+            >
+        </div>
+
+    </header>
+
+    <!-- PROJECT OVERVIEW -->
+    <section class="project-section">
+
+        <div class="section-heading">
+            <span>01 / INTRODUCTION</span>
+            <h2>Project <span>Overview</span></h2>
+        </div>
+
+        <div class="overview-card">
+            <p>
+                ColorMesh is a graph-coloring-based project that
+                explores conflict-free allocation of network keys
+                and resources. It represents network nodes as
+                vertices and their relationships as edges.
+            </p>
+
+            <p>
+                By assigning different colors to connected nodes,
+                the approach aims to prevent conflicting resource
+                assignments and reduce the risk of repeated key
+                allocation in the modeled network.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- PROBLEM STATEMENT -->
+    <section class="project-section">
+
+        <div class="section-heading">
+            <span>02 / THE CHALLENGE</span>
+            <h2>Problem <span>Statement</span></h2>
+        </div>
+
+        <div class="problem-grid">
+
+            <div class="info-card">
+                <div class="card-icon">01</div>
+                <h3>Resource Conflicts</h3>
+                <p>
+                    Assigning the same resource to connected
+                    network nodes can create allocation conflicts
+                    and affect efficient resource management.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">02</div>
+                <h3>Key Reuse Risks</h3>
+                <p>
+                    Repeated key assignments in a network can
+                    introduce security concerns when resource
+                    allocation is not properly organized.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">03</div>
+                <h3>Complex Allocation</h3>
+                <p>
+                    Managing multiple connected nodes requires
+                    a systematic approach to identify and
+                    avoid conflicting assignments.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROPOSED SOLUTION -->
+    <section class="project-section">
+
+        <div class="section-heading">
+            <span>03 / OUR APPROACH</span>
+            <h2>Proposed <span>Solution</span></h2>
+        </div>
+
+        <div class="solution-layout">
+
+            <div class="solution-image">
+                <img
+                    src="../images/projects/colormesh.png"
+                    alt="Graph coloring concept used in ColorMesh"
+                >
+            </div>
+
+            <div class="solution-content">
+
+                <h3>Graph Coloring Technique</h3>
+
+                <p>
+                    ColorMesh uses the concept of graph coloring
+                    to represent and organize resource allocation
+                    among connected network nodes.
+                </p>
+
+                <p>
+                    Each node is assigned a color based on its
+                    connections. Adjacent nodes receive different
+                    colors, helping the model represent
+                    conflict-free allocation.
+                </p>
+
+                <ul>
+                    <li>Represent network elements as graph nodes.</li>
+                    <li>Represent relationships using graph edges.</li>
+                    <li>Identify adjacent nodes.</li>
+                    <li>Assign different colors to connected nodes.</li>
+                    <li>Use the coloring assignment to model resource allocation.</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WORKING PROCESS -->
+    <section class="project-section">
+
+        <div class="section-heading">
+            <span>04 / IMPLEMENTATION</span>
+            <h2>How It <span>Works</span></h2>
+        </div>
+
+        <div class="workflow">
+
+            <div class="workflow-step">
+                <span>01</span>
+                <h3>Graph Creation</h3>
+                <p>
+                    Create a graph containing network nodes
+                    and their connections.
+                </p>
+            </div>
+
+            <div class="workflow-step">
+                <span>02</span>
+                <h3>Node Identification</h3>
+                <p>
+                    Identify connected nodes and determine
+                    their neighboring relationships.
+                </p>
+            </div>
+
+            <div class="workflow-step">
+                <span>03</span>
+                <h3>Color Assignment</h3>
+                <p>
+                    Assign colors while ensuring that
+                    adjacent nodes have different colors.
+                </p>
+            </div>
+
+            <div class="workflow-step">
+                <span>04</span>
+                <h3>Conflict Analysis</h3>
+                <p>
+                    Examine the resulting assignments
+                    to identify potential resource conflicts.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ALGORITHM -->
+    <section class="project-section">
+
+        <div class="section-heading">
+            <span>05 / LOGIC</span>
+            <h2>Algorithm <span>Concept</span></h2>
+        </div>
+
+        <div class="algorithm-card">
+
+            <h3>Graph Coloring - Basic Workflow</h3>
+
+            <ol>
+                <li>Start with an uncolored graph.</li>
+                <li>Select an uncolored node.</li>
+                <li>Check the colors assigned to its adjacent nodes.</li>
+                <li>Choose an available color not used by its neighbors.</li>
+                <li>Assign that color to the selected node.</li>
+                <li>Repeat until all nodes are colored.</li>
+                <li>Review the graph for adjacent nodes sharing a color.</li>
+            </ol>
+
+            <div class="algorithm-note">
+                The objective is to ensure that no two adjacent
+                vertices share the same color.
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TECHNOLOGIES -->
+    <section class="project-section">
+
+        <div class="section-heading">
+            <span>06 / DEVELOPMENT</span>
+            <h2>Technologies <span>Used</span></h2>
+        </div>
+
+        <div class="technology-grid">
+
+            <div class="technology-card">
+                <h3>Python</h3>
+                <p>
+                    Used as the programming language for
+                    implementing the project logic.
+                </p>
+            </div>
+
+            <div class="technology-card">
+                <h3>Graph Theory</h3>
+                <p>
+                    Provides the mathematical model for
+                    representing nodes and their connections.
+                </p>
+            </div>
+
+            <div class="technology-card">
+                <h3>Graph Coloring</h3>
+                <p>
+                    Provides the allocation concept for
+                    avoiding conflicts between adjacent nodes.
+                </p>
+            </div>
+
+            <div class="technology-card">
+                <h3>Cybersecurity Concepts</h3>
+                <p>
+                    Connects resource allocation with
+                    network key-reuse prevention concepts.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- OUTCOME -->
+    <section class="project-section">
+
+        <div class="section-heading">
+            <span>07 / PROJECT IMPACT</span>
+            <h2>Expected <span>Outcome</span></h2>
+        </div>
+
+        <div class="outcome-card">
+
+            <h3>Conflict-Free Resource Allocation</h3>
+
+            <p>
+                The project demonstrates how graph coloring can
+                provide a structured way to model resource
+                allocation in connected network environments.
+            </p>
+
+            <div class="outcome-points">
+                <span>✓ Organized node allocation</span>
+                <span>✓ Reduced allocation conflicts</span>
+                <span>✓ Graph-based visualization</span>
+                <span>✓ Security-aware resource planning</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="project-footer">
+
+        <h2>Explore More <span>Projects</span></h2>
+
+        <p>
+            Interested in my technical work?
+            Explore the other projects in my portfolio.
+        </p>
+
+        <a href="../index.html#projects" class="project-button">
+            Back to All Projects ↗
+        </a>
+
+        <p class="copyright">
+            © 2026 Vishalini Kannan. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
